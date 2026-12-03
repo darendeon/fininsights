@@ -1,0 +1,16 @@
+{
+  "name": "fininsights-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FinInsights standalone web & PWA financial ledger powered by Cloudflare Workers + D1 (Free Tier).",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "d1:create": "wrangler d1 create fininsights-db",
+    "d1:migrate:local": "wrangler d1 migrations apply fininsights-db --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply fininsights-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
